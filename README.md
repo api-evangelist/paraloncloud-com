@@ -1,4 +1,4 @@
-# ParalonCloud Rentals
+# ParalonCloud
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,145 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ParalonCloud Rentals is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://paraloncloud.com/
+ParalonCloud provides a decentralized GPU cloud platform where developers can rent GPU compute by the minute, run AI inference via an OpenAI‑compatible API, and providers can earn USD by sharing idle GPU capacity. The service offers on‑demand GPU rentals, an inference API, and cloud rendering, targeting AI developers, data‑center capacity buyers, and GPU providers.
+
+**Areas:** GPU · Cloud · AI · Decentralized · Marketplace
+
+## ParalonCloud on APIs.io
+
+Everything profiled for ParalonCloud is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/paraloncloud-com/](https://apis.io/providers/paraloncloud-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (5)
+
+- [ParalonCloud Account API](https://apis.io/apis/paraloncloud-com/paraloncloud-com-account-api/) — Balance.
+- [ParalonCloud Provider API](https://apis.io/apis/paraloncloud-com/paraloncloud-com-provider-api/) — Your own nodes and earnings. Nodes scope.
+- [ParalonCloud Renders API](https://apis.io/apis/paraloncloud-com/paraloncloud-com-renders-api/) — Upload a .blend, render a frame or an animation, get the files. Render scope.
+- [ParalonCloud Rentals API](https://apis.io/apis/paraloncloud-com/paraloncloud-com-rentals-api/) — Find a GPU, start it, poll for its link, stop it. Rental scope.
+- [ParalonCloud SSH keys API](https://apis.io/apis/paraloncloud-com/paraloncloud-com-ssh-keys-api/) — Public keys for SSH rentals. Rental scope.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [ParalonCloud Agentic Access](https://apis.io/agentic-access/paraloncloud-com/paraloncloud-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CreateRender](https://apis.io/schemas/paraloncloud-com/paraloncloud-com-create-render/)
+- [Node](https://apis.io/schemas/paraloncloud-com/paraloncloud-com-node/)
+- [Offer](https://apis.io/schemas/paraloncloud-com/paraloncloud-com-offer/)
+- [Render](https://apis.io/schemas/paraloncloud-com/paraloncloud-com-render/)
+- [RenderGroup](https://apis.io/schemas/paraloncloud-com/paraloncloud-com-render-group/)
+- [RenderSettings](https://apis.io/schemas/paraloncloud-com/paraloncloud-com-render-settings/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Paraloncloud Com Context](https://apis.io/jsonld/paraloncloud-com/paraloncloud-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [ParalonCloud API Rules](https://apis.io/rules/paraloncloud-com/paraloncloud-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [ParalonCloud Authentication](https://apis.io/security/paraloncloud-com/paraloncloud-com-authentication/)
+- [ParalonCloud Domain Security](https://apis.io/security/paraloncloud-com/paraloncloud-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [ParalonCloud Plans Pricing](https://apis.io/plans/paraloncloud-com/paraloncloud-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://paraloncloud.com/)
+- [Documentation](https://paraloncloud.com/docs)
+- [API reference](https://paraloncloud.com/llms.txt)
+- [Pricing](https://paraloncloud.com/pricing)
+- [Support](https://paraloncloud.com/support)
+- [Terms of service](https://paraloncloud.com/terms)
+- [Privacy policy](https://paraloncloud.com/privacy)
+- [Status](https://paraloncloud.com/status)
+
+## API Evangelist rating
+
+**Kin Score 56.6** — strong · rubric 0.43.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 68.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 52.8 |
+| Access clarity | 48.5 |
+
+**Agent readiness 57.7** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | yes |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 19.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/paraloncloud-com/](https://apis.io/providers/paraloncloud-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for ParalonCloud: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/paraloncloud-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
